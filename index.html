@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple BMI Calculator</title>
+</head>
+<body>
+  <h2>Simple BMI Calculator</h2>
+
+  <label>Weight (kg): </label>
+  <input type="number" id="weight"><br><br>
+
+  <label>Height (cm): </label>
+  <input type="number" id="height"><br><br>
+
+  <button onclick="calculateBMI()">Calculate</button>
+
+  <p id="result"></p>
+
+  <script>
+    function calculateBMI() {
+      let weight = document.getElementById("weight").value;
+      let height = document.getElementById("height").value;
+
+      height = height / 100; // convert cm to meter      let bmi = weight / (height * height);
+
+      document.getElementById("result").innerText = "Your BMI is: " + bmi.toFixed(2);
+    }
+  </script>
+</body>
+</html>
